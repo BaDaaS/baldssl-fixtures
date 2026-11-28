@@ -18,6 +18,8 @@ unpacks it into `tests/fixtures`.
 | `cavp/drbg/`         | NIST CAVP HMAC_DRBG vectors (`HMAC_DRBG.rsp` of each mode of `drbgtestvectors.zip`), unchanged    |
 | `cavp/ecdsa/`        | NIST CAVP ECDSA vectors (`SigVer.rsp` and `SigGen.txt` of `186-4ecdsatestvectors.zip`), unchanged |
 | `cavp/sha/`          | NIST CAVP SHA vectors (the 21 `.rsp` files of `shabytetestvectors.zip`), unchanged                |
+| `cavp/sha3/`         | NIST CAVP SHA-3 vectors (the 12 `.rsp` files of `sha-3bytetestvectors.zip`), unchanged            |
+| `cavp/shake/`        | NIST CAVP SHAKE vectors (the 8 `.rsp` files of `shakebytetestvectors.zip`), unchanged             |
 | `ecdsa/`             | ECDSA signatures made by OpenSSL, for verification                                                |
 | `ed25519/`           | OpenSSL\'s Ed25519 verdicts on the ed25519-speccheck edge cases, and its signatures               |
 | `req/`               | How OpenSSL reads `req -subj`, and the requests it writes                                         |
@@ -39,6 +41,7 @@ conversion.
 - `req/subj-names.txt`, `req/requests.txt` and `req/certificates.txt`: baldssl's `scripts/gen-subj-names.py`, `scripts/gen-requests.py` and `scripts/gen-certificates.py`.
 - `ed25519/`: baldssl's `scripts/gen-ed25519-vectors.py`, from the `cases.json` of [ed25519-speccheck](https://github.com/novifinancial/ed25519-speccheck) at commit `65519336fda7` (Chalkias, Garillot and Nikolaenko, [ePrint 2020/1244](https://eprint.iacr.org/2020/1244)).
 - `cavp/sha/<hash>{ShortMsg,LongMsg,Monte}.rsp`: the 21 response files of NIST's byte-oriented [`shabytetestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/secure-hashing) (SHA-256 of the archive `929ef80b7b3418aca026643f6f248815913b60e01741a44bba9e118067f4c9b8`), for SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, SHA-512/224 and SHA-512/256, unchanged (CRLF line endings included). The intermediate-value `.txt` files of the Monte Carlo test are left out.
+- `cavp/sha3/SHA3_<d>{ShortMsg,LongMsg,Monte}.rsp` and `cavp/shake/SHAKE<n>{ShortMsg,LongMsg,VariableOut,Monte}.rsp`: the response files of NIST's byte-oriented [`sha-3bytetestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/secure-hashing) (SHA-256 `cd07701af2e47f5cc889d642528b4bf11f8b6eb55797c7307a96828ed8d8fc8c`) and `shakebytetestvectors.zip` (SHA-256 `debfebc3157b3ceea002b84ca38476420389a3bf7e97dc5f53ea4689a16de4c7`), unchanged (CRLF line endings included).
 - `cavp/drbg/HMAC_DRBG_<mode>.rsp`: the `HMAC_DRBG.rsp` of `drbgvectors_no_reseed.zip`, `drbgvectors_pr_false.zip` and `drbgvectors_pr_true.zip`, inside NIST's [`drbgtestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/random-number-generators), unchanged.
 
 baldssl's scripts write them, from real OpenSSL binaries, into baldssl's
