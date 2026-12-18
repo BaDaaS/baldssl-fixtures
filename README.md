@@ -44,6 +44,16 @@ conversion.
 - `cavp/sha3/SHA3_<d>{ShortMsg,LongMsg,Monte}.rsp` and `cavp/shake/SHAKE<n>{ShortMsg,LongMsg,VariableOut,Monte}.rsp`: the response files of NIST's byte-oriented [`sha-3bytetestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/secure-hashing) (SHA-256 `cd07701af2e47f5cc889d642528b4bf11f8b6eb55797c7307a96828ed8d8fc8c`) and `shakebytetestvectors.zip` (SHA-256 `debfebc3157b3ceea002b84ca38476420389a3bf7e97dc5f53ea4689a16de4c7`), unchanged (CRLF line endings included).
 - `cavp/drbg/HMAC_DRBG_<mode>.rsp`: the `HMAC_DRBG.rsp` of `drbgvectors_no_reseed.zip`, `drbgvectors_pr_false.zip` and `drbgvectors_pr_true.zip`, inside NIST's [`drbgtestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/random-number-generators), unchanged.
 
+- `certs/web-*.crt`: the chains six public web servers sent on 2026-12-18
+  (`openssl s_client -showcerts`): letsencrypt.org, www.wikipedia.org,
+  github.com, www.google.com, www.cloudflare.com and www.digicert.com, each
+  numbered in the order the server sent it (1 is the server's own
+  certificate), a certificate already in an earlier chain left out. They are
+  real certificates, kept as they were sent, so that their `golden/` output
+  checks baldssl against what CAs issue: Certificate Transparency
+  timestamps, policies, Authority Information Access, RSA, EC and cross-signed
+  roots. `scripts/gen/golden.sh --certs` keeps them.
+
 baldssl's scripts write them, from real OpenSSL binaries, into baldssl's
 `tests/fixtures`:
 

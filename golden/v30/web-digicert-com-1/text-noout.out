@@ -1,0 +1,135 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            09:40:e4:93:11:b3:0f:62:6b:7a:89:46:2c:07:5f:ca
+        Signature Algorithm: sha384WithRSAEncryption
+        Issuer: C = US, O = "DigiCert, Inc.", CN = DigiCert G5 TLS RSA4096 SHA384 2021 CA1
+        Validity
+            Not Before: Dec 12 00:00:00 2026 GMT
+            Not After : Jan 26 23:59:59 2027 GMT
+        Subject: jurisdictionC = US, jurisdictionST = Utah, businessCategory = Private Organization, serialNumber = 5299537-0142, C = US, ST = Utah, L = Lehi, O = "DigiCert, Inc.", CN = www.digicert.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (3072 bit)
+                Modulus:
+                    00:bb:63:ee:60:ea:59:aa:43:a4:a0:93:f9:60:f0:
+                    11:e1:a5:6a:0c:11:84:88:1f:c3:9e:ab:6f:1c:bd:
+                    6e:40:99:8a:4a:7c:54:ee:68:2a:4d:af:13:40:5f:
+                    c7:a9:9d:b0:ba:d7:f8:76:44:a7:b5:b0:92:ac:3f:
+                    0b:ab:5d:97:d7:7c:da:56:4d:a7:4f:98:1d:4a:54:
+                    ad:46:ee:0a:90:37:23:92:a9:35:52:9b:6d:11:87:
+                    fb:58:7e:d4:a0:c5:e4:34:25:bf:4c:5b:65:74:8f:
+                    df:24:4c:ec:6d:28:69:bf:e2:62:0a:35:3f:0f:1e:
+                    02:70:fb:7e:de:f0:30:43:db:0f:fe:fe:bb:38:c0:
+                    ae:22:25:29:22:db:ad:6b:6c:2e:0e:a4:2d:44:b7:
+                    8b:74:93:af:d0:1d:af:26:57:e4:f1:7e:5d:0d:b5:
+                    2e:1f:cc:aa:75:f5:77:6c:00:25:54:46:dc:55:d0:
+                    97:80:c1:40:37:25:77:f8:2a:88:b6:e0:51:cd:11:
+                    6e:03:70:ce:96:b8:31:92:9e:fe:3f:f0:13:41:89:
+                    b6:b7:e7:49:75:45:67:13:8c:a4:09:43:2b:62:a1:
+                    e1:a8:be:f2:91:3f:e4:b7:14:2f:05:8d:8c:64:01:
+                    d7:fd:79:c2:5f:02:e4:a3:3d:31:f7:18:c0:34:24:
+                    14:40:4e:48:0d:3a:cf:f9:60:db:3b:03:47:62:22:
+                    dd:01:f7:a2:39:ed:95:8e:4c:cd:8f:ac:71:89:fd:
+                    1b:cf:99:06:02:39:5d:7a:4a:49:a1:b8:7a:59:21:
+                    84:05:94:05:f4:e4:84:eb:ac:ba:c1:f3:9d:3a:32:
+                    80:12:0a:7f:cb:26:7f:fa:ba:a9:7b:4e:bd:f8:73:
+                    6f:25:92:fb:ea:26:66:ff:e5:58:9a:1d:9f:9d:0a:
+                    14:b2:92:70:a7:b4:79:4d:12:ff:74:b8:23:59:b8:
+                    1d:d2:28:b7:07:4d:88:36:0f:83:de:66:41:24:87:
+                    59:ae:a3:db:48:bf:9e:ec:ed:6b
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Authority Key Identifier: 
+                AE:BA:94:33:BA:EF:37:4D:0B:D7:18:EF:4A:E4:A1:0D:BC:07:B6:73
+            X509v3 Subject Key Identifier: 
+                AD:77:A2:F1:09:AE:1A:DC:5D:BD:40:91:22:A7:79:47:B7:73:0B:08
+            X509v3 Subject Alternative Name: 
+                DNS:www.digicert.com, DNS:digicert.com
+            X509v3 Certificate Policies: 
+                Policy: 2.16.840.1.114412.2.1
+                Policy: 2.23.140.1.1
+                  CPS: http://www.digicert.com/CPS
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://crl3.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-5.crl
+                Full Name:
+                  URI:http://crl4.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-5.crl
+            Authority Information Access: 
+                OCSP - URI:http://ocsp.digicert.com
+                CA Issuers - URI:http://cacerts.digicert.com/DigiCertG5TLSRSA4096SHA3842021CA1-1.crt
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:
+                                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8
+                    Timestamp : Dec 12 07:14:27.015 2026 GMT
+                    Extensions: 00:00:05:00:6A:02:FB:0E
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:18:96:C1:97:59:19:B6:2C:FF:E7:BE:45:
+                                0F:E4:BF:C1:6A:37:42:44:22:F5:0C:37:02:87:C3:F3:
+                                3D:AC:15:E6:02:20:77:21:4F:A5:65:86:32:B9:CE:40:
+                                57:5A:85:9F:75:ED:E9:A1:C9:1D:32:D2:C1:51:8B:27:
+                                BE:2F:63:18:A5:80
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 00:1A:5D:1A:1C:2D:93:75:B6:48:55:78:F8:2F:71:A1:
+                                AE:6E:EF:39:7D:29:7C:8A:E3:15:7B:CA:DE:E1:A0:1E
+                    Timestamp : Dec 12 07:14:26.992 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:B0:AC:D9:F2:F3:9E:BC:6A:DA:04:B7:
+                                38:9B:EA:C9:91:56:8F:89:9E:A0:AD:74:2C:80:68:80:
+                                97:72:2F:A0:CB:02:21:00:E0:53:6D:C8:4E:6C:42:24:
+                                57:5A:A7:AF:D6:7D:0C:81:61:52:9D:79:49:68:5C:CA:
+                                27:DF:2B:51:00:6E:C2:03
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 46:A2:39:67:C6:0D:B6:46:87:C6:6F:3D:F9:99:94:76:
+                                93:A6:A6:11:20:84:57:D5:55:E7:E3:D0:A1:D9:B6:46
+                    Timestamp : Dec 12 07:14:27.008 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:8F:B2:E3:EE:CA:A2:B4:1C:FA:F9:01:
+                                51:EC:68:0E:04:02:6B:6F:49:6C:6B:BF:7A:7E:75:A5:
+                                C6:42:81:A1:19:02:20:1B:0E:AB:80:61:52:A6:CE:EF:
+                                98:12:51:33:D6:C4:97:D8:EF:BC:EB:07:73:A4:03:1A:
+                                8F:CE:23:F4:67:F0:DA
+    Signature Algorithm: sha384WithRSAEncryption
+    Signature Value:
+        68:c8:fe:fd:59:33:09:49:47:40:89:62:13:48:3f:a0:d7:af:
+        52:2a:48:3f:8e:93:d5:b6:8e:c3:4f:95:77:f9:7e:3e:b8:27:
+        5e:26:8d:07:fb:76:c8:d7:3b:b2:6d:92:86:6a:75:47:3f:2e:
+        9a:81:a6:6a:61:47:b6:be:89:a8:d5:51:c4:39:8f:46:16:79:
+        4c:3f:ac:15:34:e6:2c:c8:d5:a0:43:82:d7:eb:fd:20:74:72:
+        7e:4e:f6:cb:95:ad:1e:60:6d:e1:a3:62:00:ef:ad:28:b8:6c:
+        2a:85:f3:c5:06:d7:62:a5:de:0e:6d:88:ef:93:79:a0:07:84:
+        fb:18:29:7c:c2:bc:87:c8:64:9b:36:4a:c3:6c:f3:c1:9a:6a:
+        3e:00:f6:56:02:ea:b3:a3:9d:f7:95:a4:db:67:42:a1:69:b9:
+        43:11:93:12:e9:10:af:d5:e4:95:cb:c5:bb:89:cf:3a:5d:85:
+        cc:9c:5c:e7:26:0c:6a:28:f1:d9:da:4b:d2:52:f6:89:f1:bb:
+        dd:86:84:06:a0:16:db:05:68:e4:ad:5a:da:cc:9b:66:5e:d7:
+        d9:d5:b0:53:20:05:1f:be:fe:fd:30:ac:4f:0f:bf:32:2b:6c:
+        ae:b2:6a:a3:97:53:08:eb:c1:9d:92:ca:47:e5:28:2b:76:d9:
+        4c:78:65:34:a0:b1:81:55:56:c7:12:7f:7d:16:19:4b:11:34:
+        82:db:41:35:fb:d6:e6:37:c3:32:27:46:30:8b:8b:67:11:4e:
+        3a:7e:47:ff:7d:86:dc:9a:a8:74:00:9d:a5:11:c3:85:d1:89:
+        98:9e:5d:09:dd:26:2c:3d:94:64:e9:94:17:a8:dc:03:77:12:
+        e2:7c:52:49:e0:a5:b2:69:46:58:9b:80:c4:3d:24:d6:6a:32:
+        54:ef:7d:ea:e0:79:8b:ef:9b:1e:12:53:df:5d:ac:3d:0d:c4:
+        08:24:b7:57:29:4f:3d:41:36:e0:38:45:9e:ab:36:32:0b:6b:
+        45:78:ce:c8:83:29:e8:db:5e:2e:b9:58:0d:99:91:8e:5d:b6:
+        21:d1:2b:3c:ca:de:aa:cb:d5:0b:fc:c7:10:1d:85:1a:5d:65:
+        d9:27:0e:f5:89:29:13:3c:6e:a7:be:1b:84:33:34:4a:76:cf:
+        73:a7:01:97:a1:3c:3a:f4:f2:bc:96:6a:90:42:8a:c2:49:f8:
+        6d:c5:f9:cf:b6:b5:c8:1a:f5:d1:2b:c0:e2:02:5b:cd:e8:41:
+        a9:26:a7:c1:9f:25:1a:c6:af:29:50:aa:12:60:42:ab:6c:c5:
+        3d:49:4a:42:b2:e6:de:42:b4:6f:6f:7f:5a:9b:43:6f:02:bd:
+        53:98:8f:f7:68:5f:cb:fb

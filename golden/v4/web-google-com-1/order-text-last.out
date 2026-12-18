@@ -1,0 +1,82 @@
+sha256 Fingerprint=4E:B2:EA:5C:51:45:6C:1A:45:F2:8D:17:E0:6F:61:AE:95:75:E3:53:10:77:FF:DC:FF:7D:F8:C2:E5:0F:A9:22
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            fb:3a:17:e4:dc:c7:4b:68:10:c9:b0:65:26:9b:22:b4
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=Google Trust Services, CN=WR2
+        Validity
+            Not Before: Nov 30 08:37:04 2026 GMT
+            Not After : Feb 22 08:37:03 2027 GMT
+        Subject: CN=www.google.com
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit field, 128 bit security level)
+                pub:
+                    04:c4:e0:9b:0e:7c:7f:49:f9:a0:1d:2d:e2:f6:cd:80:
+                    7f:c7:b7:c7:1e:f6:76:08:36:1d:a1:8a:a9:e6:f7:95:
+                    31:15:e6:7e:a2:39:bb:ff:07:9c:21:83:87:fb:28:ce:
+                    b7:05:b2:04:53:c6:02:d5:f9:47:32:98:60:f2:c2:8f:
+                    e3
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                9E:10:AE:01:DA:09:D4:DB:08:9D:CF:E8:55:63:2C:CC:05:D3:BF:52
+            X509v3 Authority Key Identifier: 
+                DE:1B:1E:ED:79:15:D4:3E:37:24:C3:21:BB:EC:34:39:6D:42:B2:30
+            Authority Information Access: 
+                CA Issuers - URI:http://i.pki.goog/wr2.crt
+            X509v3 Subject Alternative Name: 
+                DNS:www.google.com
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://c.pki.goog/wr2/9UVbN0w5E6Y.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 00:1A:5D:1A:1C:2D:93:75:B6:48:55:78:F8:2F:71:A1:
+                                AE:6E:EF:39:7D:29:7C:8A:E3:15:7B:CA:DE:E1:A0:1E
+                    Timestamp : Nov 30 09:37:05.359 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:F1:48:04:A9:F7:43:4E:FA:7C:AE:1B:
+                                1F:3B:DC:11:47:86:BB:46:86:90:91:82:81:0E:12:9C:
+                                A6:34:23:73:E0:02:21:00:94:C9:C6:4F:AA:E2:26:9D:
+                                72:43:6A:DE:7D:67:28:45:5F:69:62:0C:1B:ED:BC:B5:
+                                A3:15:9E:5B:BC:94:80:E1
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:
+                                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8
+                    Timestamp : Nov 30 09:37:05.924 2026 GMT
+                    Extensions: 00:00:05:00:5C:8E:26:F1
+                    Signature : ecdsa-with-SHA256
+                                30:46:02:21:00:86:7D:73:3D:DB:4A:B6:4A:9C:8E:93:
+                                8E:1C:E3:73:23:70:F9:0E:19:17:BA:01:8D:75:F4:BF:
+                                BE:D6:6A:2F:13:02:21:00:F8:AA:3C:8A:AF:B1:53:19:
+                                03:64:08:53:70:8C:8E:96:7D:09:EC:D2:E6:BB:E6:39:
+                                98:18:23:B1:76:2C:C5:0E
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        5a:fd:48:f7:79:0f:74:42:6d:0f:b7:a1:c1:41:3f:65:84:6b:75:c0:47:76:e3:e4:
+        d4:30:61:48:a3:71:47:25:bd:a6:cc:3b:40:6b:30:a3:62:0d:4c:e9:a1:14:89:42:
+        06:b6:f8:72:97:9e:16:ac:df:0a:6e:9a:56:01:76:3d:29:9c:4b:dd:b0:04:69:fa:
+        35:fc:02:de:6e:5c:7b:d8:7b:9a:fc:a3:51:4e:4e:10:49:7b:29:ff:41:63:cb:e2:
+        b8:6c:67:30:7d:16:f7:18:b3:87:91:bc:bc:15:e5:c2:35:79:c9:1f:6d:ad:b3:6e:
+        54:ea:ce:6f:f8:cb:13:89:fd:aa:5e:b3:1f:cc:62:ca:40:e3:08:34:41:58:17:e9:
+        a3:12:66:5a:38:fb:78:f3:5e:96:bc:5c:74:1f:b4:81:ec:62:a7:1c:6a:89:07:41:
+        ea:3c:b5:b7:6f:3a:c9:73:ce:27:62:fc:2b:2e:f2:d7:bb:2d:df:36:15:be:b1:c4:
+        0d:6f:42:42:85:10:c0:7b:21:99:70:9a:18:cc:25:16:58:82:d5:c6:b8:a8:ac:d8:
+        11:27:69:d1:de:fa:ae:e6:c2:66:16:08:32:6c:20:e1:0c:3e:f6:0a:21:93:04:9f:
+        76:03:95:7c:04:6e:97:7f:30:8f:ac:25:30:68:44:f5
