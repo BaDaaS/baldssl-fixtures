@@ -1,0 +1,101 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            06:e9:30:35:05:3a:49:ee:d0:15:9c:a0:9d:fe:d0:63:95:9c
+        Signature Algorithm: ecdsa-with-SHA384
+        Issuer: C = US, O = Let's Encrypt, CN = YE1
+        Validity
+            Not Before: Dec  7 18:53:16 2026 GMT
+            Not After : Mar  7 18:53:15 2027 GMT
+        Subject: CN = letsencrypt.org
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:c2:44:a6:da:99:6b:9e:ee:00:3e:7b:31:35:8d:
+                    6b:4a:81:94:f8:aa:ff:3a:bc:45:06:cc:b1:0f:3f:
+                    36:8d:a9:71:f5:19:be:16:4c:d4:fc:b3:51:45:a9:
+                    0f:42:1e:2f:f8:66:1e:4f:2e:33:2b:23:87:dd:65:
+                    00:24:5b:34:b0
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                07:73:DA:4E:29:66:7E:BD:84:6A:13:09:56:A0:7D:59:EF:EF:82:F6
+            X509v3 Authority Key Identifier: 
+                BB:20:CA:47:0B:FE:D7:E5:9C:F9:8F:09:2A:A3:8C:37:45:B1:BC:D8
+            Authority Information Access: 
+                CA Issuers - URI:http://ye1.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:cp.letsencrypt.org, DNS:cp.root-x1.letsencrypt.org, DNS:cps.letsencrypt.org, DNS:cps.root-x1.letsencrypt.org, DNS:helloworld.letsencrypt.org, DNS:lencr.org, DNS:letsencrypt.com, DNS:letsencrypt.org, DNS:status.letsencrypt.org, DNS:www.lencr.org, DNS:www.letsencrypt.com, DNS:www.letsencrypt.org
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://ye1.c.lencr.org/29.crl
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 00:1A:5D:1A:1C:2D:93:75:B6:48:55:78:F8:2F:71:A1:
+                                AE:6E:EF:39:7D:29:7C:8A:E3:15:7B:CA:DE:E1:A0:1E
+                    Timestamp : Dec  7 19:51:46.633 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:60:A9:EF:83:3C:8A:6F:EF:C2:45:6A:D1:
+                                C7:87:80:35:C0:66:31:8E:79:A0:8E:4E:58:AE:4B:53:
+                                82:9A:A2:18:02:21:00:AA:AA:2F:33:2B:2A:EF:01:48:
+                                6D:A0:11:74:95:A1:71:38:54:0E:99:62:E9:4D:DE:31:
+                                98:F6:87:A6:72:17:D5
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:
+                                AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+                    Timestamp : Dec  7 19:51:46.658 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:3E:B9:62:E2:31:FE:60:1B:B5:23:13:24:
+                                3A:E6:77:6E:E8:7C:D7:FD:E1:ED:F8:D9:7E:EE:F6:A3:
+                                53:3B:E4:06:02:21:00:D0:AC:C5:2D:4E:A8:52:2D:45:
+                                E3:78:2A:37:51:0B:09:06:2B:14:E7:0A:AF:7E:59:88:
+                                7F:27:A6:3A:68:28:8C
+    Signature Algorithm: ecdsa-with-SHA384
+    Signature Value:
+        30:65:02:30:28:c9:a6:5f:d0:e9:45:fc:c5:70:18:be:37:04:
+        1e:29:0c:be:b4:27:ab:e9:d1:79:eb:67:64:92:42:f6:68:9c:
+        22:71:2c:58:b1:25:e9:4c:33:a8:f2:15:8e:07:13:d2:02:31:
+        00:98:dc:5c:ff:09:00:0f:f0:43:4e:da:1b:48:6c:cb:61:0a:
+        f3:5b:a7:7f:3e:02:34:c6:5d:95:59:8a:ac:a8:d3:41:6c:95:
+        67:30:9e:22:2c:17:e8:d9:54:41:ca:71:53
+-----BEGIN CERTIFICATE-----
+MIIEczCCA/mgAwIBAgISBukwNQU6Se7QFZygnf7QY5WcMAoGCCqGSM49BAMDMDMx
+CzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZ
+RTEwHhcNMjYxMjA3MTg1MzE2WhcNMjcwMzA3MTg1MzE1WjAaMRgwFgYDVQQDEw9s
+ZXRzZW5jcnlwdC5vcmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAATCRKbamWue
+7gA+ezE1jWtKgZT4qv86vEUGzLEPPzaNqXH1Gb4WTNT8s1FFqQ9CHi/4Zh5PLjMr
+I4fdZQAkWzSwo4IDBDCCAwAwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsG
+AQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFAdz2k4pZn69hGoTCVagfVnv
+74L2MB8GA1UdIwQYMBaAFLsgykcL/tflnPmPCSqjjDdFsbzYMDMGCCsGAQUFBwEB
+BCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3llMS5pLmxlbmNyLm9yZy8wggEHBgNV
+HREEgf8wgfyCEmNwLmxldHNlbmNyeXB0Lm9yZ4IaY3Aucm9vdC14MS5sZXRzZW5j
+cnlwdC5vcmeCE2Nwcy5sZXRzZW5jcnlwdC5vcmeCG2Nwcy5yb290LXgxLmxldHNl
+bmNyeXB0Lm9yZ4IaaGVsbG93b3JsZC5sZXRzZW5jcnlwdC5vcmeCCWxlbmNyLm9y
+Z4IPbGV0c2VuY3J5cHQuY29tgg9sZXRzZW5jcnlwdC5vcmeCFnN0YXR1cy5sZXRz
+ZW5jcnlwdC5vcmeCDXd3dy5sZW5jci5vcmeCE3d3dy5sZXRzZW5jcnlwdC5jb22C
+E3d3dy5sZXRzZW5jcnlwdC5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwLgYDVR0f
+BCcwJTAjoCGgH4YdaHR0cDovL3llMS5jLmxlbmNyLm9yZy8yOS5jcmwwggEEBgor
+BgEEAdZ5AgQCBIH1BIHyAPAAdgAAGl0aHC2TdbZIVXj4L3Ghrm7vOX0pfIrjFXvK
+3uGgHgAAAaJSD/LJAAAEAwBHMEUCIGCp74M8im/vwkVq0ceHgDXAZjGOeaCOTliu
+S1OCmqIYAiEAqqovMysq7wFIbaARdJWhcThUDpli6U3eMZj2h6ZyF9UAdgBMY9yY
+5Zwdq4j2Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAaJSD/LiAAAEAwBHMEUCID65
+YuIx/mAbtSMTJDrmd27ofNf94e342X7u9qNTO+QGAiEA0KzFLU6oUi1F43gqN1EL
+CQYrFOcKr35ZiH8npjpoKIwwCgYIKoZIzj0EAwMDaAAwZQIwKMmmX9DpRfzFcBi+
+NwQeKQy+tCer6dF562dkkkL2aJwicSxYsSXpTDOo8hWOBxPSAjEAmNxc/wkAD/BD
+TtobSGzLYQrzW6d/PgI0xl2VWYqsqNNBbJVnMJ4iLBfo2VRBynFT
+-----END CERTIFICATE-----
