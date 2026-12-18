@@ -61,7 +61,9 @@ baldssl's scripts write them, from real OpenSSL binaries, into baldssl's
   `scripts/gen-version-certs.py` for the `p256-version-*` certificates), and
   `scripts/gen-golden.sh <openssl-3.0> <openssl-3.5> <openssl-4.1>` writes
   `golden/`;
-- `scripts/gen-ec-vectors.sh` writes `keys/keypairs.txt`.
+- `scripts/gen-ec-vectors.sh` writes `keys/keypairs.txt`; its four `secp256k1` lines
+  were added later, by the same script with the same OpenSSL (3.5.9), the
+  other lines unchanged.
 
 ## Releasing a new set
 
