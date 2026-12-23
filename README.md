@@ -12,29 +12,31 @@ unpacks it into `tests/fixtures`.
 
 ## Layout
 
-| Path                 | Contents                                                                                          |
-| -------------------- | ------------------------------------------------------------------------------------------------- |
-| `acvp/ml-kem/`       | NIST ACVP ML-KEM vectors (`keyGen-FIPS203.json`, `encapDecap-FIPS203.json`), unchanged            |
-| `cases.txt`          | the `x509` argument sets every certificate is run with                                            |
-| `cavp/drbg/`         | NIST CAVP HMAC_DRBG vectors (`HMAC_DRBG.rsp` of each mode of `drbgtestvectors.zip`), unchanged    |
-| `cavp/ecdsa/`        | NIST CAVP ECDSA vectors (`SigVer.rsp` and `SigGen.txt` of `186-4ecdsatestvectors.zip`), unchanged |
-| `cavp/sha/`          | NIST CAVP SHA vectors (the 21 `.rsp` files of `shabytetestvectors.zip`), unchanged                |
-| `cavp/sha3/`         | NIST CAVP SHA-3 vectors (the 12 `.rsp` files of `sha-3bytetestvectors.zip`), unchanged            |
-| `cavp/shake/`        | NIST CAVP SHAKE vectors (the 8 `.rsp` files of `shakebytetestvectors.zip`), unchanged             |
-| `ecdsa/`             | ECDSA signatures made by OpenSSL, for verification                                                |
-| `ed25519/`           | OpenSSL\'s Ed25519 verdicts on the ed25519-speccheck edge cases, and its signatures               |
-| `req/`               | How OpenSSL reads `req -subj`, and the requests it writes                                         |
-| `x509-req/`          | The certificates `x509 -req` issues, per OpenSSL release line                                     |
-| `certs/`             | the certificates, PEM                                                                             |
-| `golden/<p>/`        | OpenSSL's output for each certificate and case, per profile: `v30` (3.0), `v3` (3.5), `v4` (4.1)  |
-| `golden/<p>/VERSION` | the OpenSSL binary that produced that profile                                                     |
-| `keys/`              | key pairs OpenSSL generated, for the curve arithmetic                                             |
+| Path                 | Contents                                                                                                               |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `acvp/ml-kem/`       | NIST ACVP ML-KEM vectors (`keyGen-FIPS203.json`, `encapDecap-FIPS203.json`), unchanged                                 |
+| `cases.txt`          | the `x509` argument sets every certificate is run with                                                                 |
+| `cavp/drbg/`         | NIST CAVP HMAC_DRBG vectors (`HMAC_DRBG.rsp` of each mode of `drbgtestvectors.zip`), unchanged                         |
+| `cavp/ecdsa/`        | NIST CAVP ECDSA vectors (`SigVer.rsp` and `SigGen.txt` of `186-4ecdsatestvectors.zip`), unchanged                      |
+| `cavp/sha/`          | NIST CAVP SHA vectors (the 21 `.rsp` files of `shabytetestvectors.zip`), unchanged                                     |
+| `cavp/sha3/`         | NIST CAVP SHA-3 vectors (the 12 `.rsp` files of `sha-3bytetestvectors.zip`), unchanged                                 |
+| `cavp/shake/`        | NIST CAVP SHAKE vectors (the 8 `.rsp` files of `shakebytetestvectors.zip`), unchanged                                  |
+| `ecdsa/`             | ECDSA signatures made by OpenSSL, for verification                                                                     |
+| `ed25519/`           | OpenSSL\'s Ed25519 verdicts on the ed25519-speccheck edge cases, and its signatures                                    |
+| `req/`               | How OpenSSL reads `req -subj`, and the requests it writes                                                              |
+| `wycheproof/ml-kem/` | C2SP Wycheproof ML-KEM vectors (`mlkem_*_test.json`, `_encaps_`, `_keygen_seed_`, `_semi_expanded_decaps_`), unchanged |
+| `x509-req/`          | The certificates `x509 -req` issues, per OpenSSL release line                                                          |
+| `certs/`             | the certificates, PEM                                                                                                  |
+| `golden/<p>/`        | OpenSSL's output for each certificate and case, per profile: `v30` (3.0), `v3` (3.5), `v4` (4.1)                       |
+| `golden/<p>/VERSION` | the OpenSSL binary that produced that profile                                                                          |
+| `keys/`              | key pairs OpenSSL generated, for the curve arithmetic                                                                  |
 
 Every file is compared byte for byte, so `.gitattributes` turns off line-ending
 conversion.
 
 ## Where the files come from
 
+- `wycheproof/ml-kem/mlkem_*.json`: the twelve ML-KEM files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d`, unchanged.
 - `acvp/ml-kem/keyGen-FIPS203.json` and `acvp/ml-kem/encapDecap-FIPS203.json`: the `internalProjection.json` of `gen-val/json-files/ML-KEM-keyGen-FIPS203` and `ML-KEM-encapDecap-FIPS203` in NIST's [ACVP-Server](https://github.com/usnistgov/ACVP-Server) at commit `3adf0837732eab0f801b387692b2db2166687208`, unchanged: the inputs and the expected results of FIPS 203's key generation, encapsulation, decapsulation and key checks.
 - `cavp/ecdsa/SigVer.rsp` and `cavp/ecdsa/SigGen.txt`: from NIST's [`186-4ecdsatestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/digital-signatures), unchanged. `SigGen.txt`, not `SigGen.rsp`, because it also gives the private key and the nonce.
 - `ecdsa/openssl-signatures.txt`: baldssl's `scripts/gen-ecdsa-signatures.sh`.
