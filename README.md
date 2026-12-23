@@ -14,6 +14,7 @@ unpacks it into `tests/fixtures`.
 
 | Path                 | Contents                                                                                          |
 | -------------------- | ------------------------------------------------------------------------------------------------- |
+| `acvp/ml-kem/`       | NIST ACVP ML-KEM vectors (`keyGen-FIPS203.json`, `encapDecap-FIPS203.json`), unchanged            |
 | `cases.txt`          | the `x509` argument sets every certificate is run with                                            |
 | `cavp/drbg/`         | NIST CAVP HMAC_DRBG vectors (`HMAC_DRBG.rsp` of each mode of `drbgtestvectors.zip`), unchanged    |
 | `cavp/ecdsa/`        | NIST CAVP ECDSA vectors (`SigVer.rsp` and `SigGen.txt` of `186-4ecdsatestvectors.zip`), unchanged |
@@ -34,6 +35,7 @@ conversion.
 
 ## Where the files come from
 
+- `acvp/ml-kem/keyGen-FIPS203.json` and `acvp/ml-kem/encapDecap-FIPS203.json`: the `internalProjection.json` of `gen-val/json-files/ML-KEM-keyGen-FIPS203` and `ML-KEM-encapDecap-FIPS203` in NIST's [ACVP-Server](https://github.com/usnistgov/ACVP-Server) at commit `3adf0837732eab0f801b387692b2db2166687208`, unchanged: the inputs and the expected results of FIPS 203's key generation, encapsulation, decapsulation and key checks.
 - `cavp/ecdsa/SigVer.rsp` and `cavp/ecdsa/SigGen.txt`: from NIST's [`186-4ecdsatestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/digital-signatures), unchanged. `SigGen.txt`, not `SigGen.rsp`, because it also gives the private key and the nonce.
 - `ecdsa/openssl-signatures.txt`: baldssl's `scripts/gen-ecdsa-signatures.sh`.
 - `req/text-<line>.txt`: baldssl's `scripts/gen-request-texts.py`, run with OpenSSL 3.0.22 (`v30`), 3.5.9 (`v3`) and 4.1.0 (`v4`).
