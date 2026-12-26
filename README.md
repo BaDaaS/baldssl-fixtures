@@ -27,6 +27,7 @@ unpacks it into `tests/fixtures`.
 | `req/`               | How OpenSSL reads `req -subj`, and the requests it writes                                                              |
 | `wycheproof/ml-kem/` | C2SP Wycheproof ML-KEM vectors (`mlkem_*_test.json`, `_encaps_`, `_keygen_seed_`, `_semi_expanded_decaps_`), unchanged |
 | `wycheproof/ml-dsa/` | C2SP Wycheproof ML-DSA vectors (`mldsa_*_sign_seed_test.json`, `_sign_noseed_`, `_verify_`), unchanged                 |
+| `wycheproof/eddsa/`  | C2SP Wycheproof EdDSA vectors (`ed25519_test.json`, `ed448_test.json`), unchanged                                      |
 | `wycheproof/ecdsa/`  | C2SP Wycheproof ECDSA vectors, DER signatures, SHA-2 and SHA-3 (`ecdsa_<curve>_<hash>_test.json`), unchanged           |
 | `x509-req/`          | The certificates `x509 -req` issues, per OpenSSL release line                                                          |
 | `certs/`             | the certificates, PEM                                                                                                  |
@@ -40,6 +41,7 @@ conversion.
 ## Where the files come from
 
 - `acvp/ml-dsa/*-FIPS204.json`: the `internalProjection.json` of `gen-val/json-files/ML-DSA-keyGen-FIPS204`, `ML-DSA-sigGen-FIPS204` and `ML-DSA-sigVer-FIPS204` in NIST's [ACVP-Server](https://github.com/usnistgov/ACVP-Server) at commit `3adf0837732eab0f801b387692b2db2166687208`, unchanged.
+- `wycheproof/eddsa/ed25519_test.json` and `ed448_test.json`: the EdDSA files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d`, unchanged.
 - `wycheproof/ecdsa/ecdsa_*.json`: the fifteen ECDSA files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d` for secp256r1, secp384r1, secp521r1 and secp256k1 with a SHA-2 or SHA-3 hash and a DER signature, unchanged. The IEEE P1363 (`_p1363_`), Bitcoin (`_bitcoin_`) and SHAKE files are left out.
 - `wycheproof/ml-dsa/mldsa_*.json`: the nine ML-DSA files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d`, unchanged.
 - `wycheproof/ml-kem/mlkem_*.json`: the twelve ML-KEM files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d`, unchanged.
