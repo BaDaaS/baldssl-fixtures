@@ -27,6 +27,7 @@ unpacks it into `tests/fixtures`.
 | `req/`               | How OpenSSL reads `req -subj`, and the requests it writes                                                              |
 | `wycheproof/ml-kem/` | C2SP Wycheproof ML-KEM vectors (`mlkem_*_test.json`, `_encaps_`, `_keygen_seed_`, `_semi_expanded_decaps_`), unchanged |
 | `wycheproof/ml-dsa/` | C2SP Wycheproof ML-DSA vectors (`mldsa_*_sign_seed_test.json`, `_sign_noseed_`, `_verify_`), unchanged                 |
+| `wycheproof/ecdsa/`  | C2SP Wycheproof ECDSA vectors, DER signatures, SHA-2 and SHA-3 (`ecdsa_<curve>_<hash>_test.json`), unchanged           |
 | `x509-req/`          | The certificates `x509 -req` issues, per OpenSSL release line                                                          |
 | `certs/`             | the certificates, PEM                                                                                                  |
 | `golden/<p>/`        | OpenSSL's output for each certificate and case, per profile: `v30` (3.0), `v3` (3.5), `v4` (4.1)                       |
@@ -39,11 +40,12 @@ conversion.
 ## Where the files come from
 
 - `acvp/ml-dsa/*-FIPS204.json`: the `internalProjection.json` of `gen-val/json-files/ML-DSA-keyGen-FIPS204`, `ML-DSA-sigGen-FIPS204` and `ML-DSA-sigVer-FIPS204` in NIST's [ACVP-Server](https://github.com/usnistgov/ACVP-Server) at commit `3adf0837732eab0f801b387692b2db2166687208`, unchanged.
+- `wycheproof/ecdsa/ecdsa_*.json`: the fifteen ECDSA files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d` for secp256r1, secp384r1, secp521r1 and secp256k1 with a SHA-2 or SHA-3 hash and a DER signature, unchanged. The IEEE P1363 (`_p1363_`), Bitcoin (`_bitcoin_`) and SHAKE files are left out.
 - `wycheproof/ml-dsa/mldsa_*.json`: the nine ML-DSA files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d`, unchanged.
 - `wycheproof/ml-kem/mlkem_*.json`: the twelve ML-KEM files of `testvectors_v1` in [C2SP/wycheproof](https://github.com/C2SP/wycheproof) at commit `cb2308fa39a7451e03405ef4796d62dc9924d82d`, unchanged.
 - `acvp/ml-kem/keyGen-FIPS203.json` and `acvp/ml-kem/encapDecap-FIPS203.json`: the `internalProjection.json` of `gen-val/json-files/ML-KEM-keyGen-FIPS203` and `ML-KEM-encapDecap-FIPS203` in NIST's [ACVP-Server](https://github.com/usnistgov/ACVP-Server) at commit `3adf0837732eab0f801b387692b2db2166687208`, unchanged: the inputs and the expected results of FIPS 203's key generation, encapsulation, decapsulation and key checks.
 - `cavp/ecdsa/SigVer.rsp` and `cavp/ecdsa/SigGen.txt`: from NIST's [`186-4ecdsatestvectors.zip`](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/digital-signatures), unchanged. `SigGen.txt`, not `SigGen.rsp`, because it also gives the private key and the nonce.
-- `ecdsa/openssl-signatures.txt`: baldssl's `scripts/gen-ecdsa-signatures.sh`.
+- `ecdsa/openssl-signatures.txt`: baldssl's `scripts/gen/ecdsa_signatures.py`.
 - `req/text-<line>.txt`: baldssl's `scripts/gen-request-texts.py`, run with OpenSSL 3.0.22 (`v30`), 3.5.9 (`v3`) and 4.1.0 (`v4`).
 - `x509-req/issued-<line>.txt`: baldssl's `scripts/gen-issued.py`, run with OpenSSL 3.0.22 (`v30`), 3.5.9 (`v3`) and 4.1.0 (`v4`).
 - `req/subj-names.txt`, `req/requests.txt` and `req/certificates.txt`: baldssl's `scripts/gen-subj-names.py`, `scripts/gen-requests.py` and `scripts/gen-certificates.py`.
@@ -69,7 +71,7 @@ baldssl's scripts write them, from real OpenSSL binaries, into baldssl's
   `scripts/gen-version-certs.py` for the `p256-version-*` certificates), and
   `scripts/gen-golden.sh <openssl-3.0> <openssl-3.5> <openssl-4.1>` writes
   `golden/`;
-- `scripts/gen-ec-vectors.sh` writes `keys/keypairs.txt`; its four `secp256k1` lines
+- `scripts/interop/keypairs.py` writes `keys/keypairs.txt`; its four `secp256k1` lines
   were added later, by the same script with the same OpenSSL (3.5.9), the
   other lines unchanged.
 
